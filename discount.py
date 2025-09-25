@@ -1,5 +1,5 @@
 # Ticket price per person
-TP = 15.0  # Base ticket price in RM
+TP = 20.0  # Base ticket price in RM
 
 def calculate_ticket_price(customer_age, occupation, day_type):
     """
@@ -42,3 +42,4 @@ print(f"Final Ticket Price: RM {price2:.2f}")  # Expected: RM 13.50 (10% discoun
 # Example 3: Customer is 30 years old, not a student, on a weekend
 price3 = calculate_ticket_price(30, "engineer", "weekend")
 print(f"Final Ticket Price: RM {price3:.2f}")  # Expected: RM 15.00 (No discount)
+
